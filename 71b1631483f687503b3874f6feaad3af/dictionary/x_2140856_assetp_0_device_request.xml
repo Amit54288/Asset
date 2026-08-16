@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2638ef50833a87503b3874f6feaad3af" extends="task" label="Device_Request" max_length="40" name="x_2140856_assetp_0_device_request" type="collection"/>
+</database>
